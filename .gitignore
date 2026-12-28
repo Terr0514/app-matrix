@@ -1,0 +1,6 @@
+# Binarios
+*.o
+*.obj
+*.exe
+*.out
+a.out
